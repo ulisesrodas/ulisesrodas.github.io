@@ -41,7 +41,7 @@
     a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
     a:hover { text-decoration-thickness: 2px; }
 
-    .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
 
     header { text-align: center; padding: 48px 0 8px; }
     header h1 { font-weight: 400; font-size: 2.3rem; margin: 0; letter-spacing: 0.01em; }
@@ -50,7 +50,7 @@
     nav a { color: var(--muted); text-decoration: none; margin: 0 11px; font-size: 1.05rem; }
     nav a:hover { color: var(--text); }
 
-    .intro { display: flex; gap: 36px; align-items: center; padding: 40px 0 16px; }
+    .intro { display: flex; gap: 36px; align-items: center; padding: 40px 0 16px; max-width: 760px; margin: 0 auto; }
     .intro img {
       width: 170px; height: 170px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
       background: var(--faint);
@@ -84,6 +84,24 @@
       border: 1px solid var(--faint); border-radius: 999px; padding: 2px 14px; font-size: 0.95rem; color: var(--muted);
     }
 
+    .project { margin-bottom: 28px; }
+    .project-title { font-weight: 600; }
+    .project p { margin: 4px 0 6px; }
+    .project .meta { font-size: 0.95rem; color: var(--muted); }
+    .project .meta a { margin-left: 2px; white-space: nowrap; }
+    .tags { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-right: 10px; vertical-align: 1px; }
+    .tags span { border: 1px solid var(--faint); border-radius: 999px; padding: 0 10px; font-size: 0.85rem; }
+
+    .columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 64px; padding-top: 12px; }
+    .col-side { font-size: 0.95em; }
+    .col-side .item-head { flex-direction: column; gap: 0; }
+
+    @media (max-width: 920px) {
+      .wrap { max-width: 720px; }
+      .columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .col-side { font-size: 1em; }
+    }
+
     footer { color: var(--muted); font-size: 0.9rem; text-align: center; padding: 56px 0 40px; }
 
     @media (max-width: 600px) {
@@ -102,6 +120,7 @@
       <h1><a href="/">Ulises Rodas Cienfuegos</a></h1>
       <nav aria-label="Principal">
         <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
         <a href="#educacion">Educación</a>
         <a href="#publicaciones">Publicaciones</a>
         <a href="cv.pdf">CV</a>
@@ -123,106 +142,129 @@
         </div>
       </div>
 
-      <section id="experiencia">
-        <h2>Experiencia</h2>
+      <div class="columns">
+        <div class="col-main">
+        <section id="experiencia">
+          <h2>Experiencia</h2>
 
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Practicante cuantitativo de Proyectos y Consultorías <span class="badge">Actual</span></span>
-            <span class="date">03/2026 – actual</span>
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Practicante cuantitativo de Proyectos y Consultorías <span class="badge">Actual</span></span>
+              <span class="date">03/2026 – actual</span>
+            </div>
+            <div class="org"><a href="https://pulso.pucp.edu.pe/">Pulso PUCP · Instituto de Analítica Social e Inteligencia Estratégica</a></div>
+            <ul>
+              <li>Limpieza y análisis de bases de datos, y elaboración de informes con Positron, R, Python, Claude Code y Prosecnur.</li>
+              <li>Coordinación y supervisión de equipos de trabajo de campo.</li>
+              <li>Elaboración de dashboards con indicadores clave para los distintos proyectos del área.</li>
+              <li>Presentación de hallazgos ante clientes corporativos, en reuniones virtuales y presenciales.</li>
+            </ul>
           </div>
-          <div class="org"><a href="https://pulso.pucp.edu.pe/">Pulso PUCP · Instituto de Analítica Social e Inteligencia Estratégica</a></div>
-          <ul>
-            <li>Limpieza y análisis de bases de datos, y elaboración de informes con Positron, R, Python, Claude Code y Prosecnur.</li>
-            <li>Coordinación y supervisión de equipos de trabajo de campo.</li>
-            <li>Elaboración de dashboards con indicadores clave para los distintos proyectos del área.</li>
-            <li>Presentación de hallazgos ante clientes corporativos, en reuniones virtuales y presenciales.</li>
+
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Practicante de Market Research</span>
+              <span class="date">08/2025 – 02/2026</span>
+            </div>
+            <div class="org"><a href="https://www.rextie.com/">Rextie</a></div>
+            <ul>
+              <li>Planificación y desarrollo de entrevistas a clientes empresa, en coordinación con la gerencia de marketing (CMO).</li>
+              <li>Análisis de datos estructurados y no estructurados con Excel y Python para obtener insights y elaborar informes.</li>
+              <li>Estudios de benchmarking, posicionamiento de marca y diagnóstico de la competencia.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Coordinador Editorial</span>
+              <span class="date">02/2023 – 01/2024</span>
+            </div>
+            <div class="org"><a href="https://revistas.pucp.edu.pe/index.php/lacolmena">Revista La Colmena PUCP</a> · Voluntariado</div>
+            <ul>
+              <li>Gestión de la comisión y de la estrategia editorial, ampliando la diversidad de autores y el posicionamiento de la revista.</li>
+              <li>Corrección de artículos y ensayos académicos según criterios metodológicos y normas APA 7.ª edición, con retroalimentación a los autores.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="educacion">
+          <h2>Educación</h2>
+
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Diplomado en Ciencia de Datos para Ciencias Sociales y Gestión Pública</span>
+              <span class="date">06/2025 – 03/2026</span>
+            </div>
+            <div class="org">Pontificia Universidad Católica del Perú (PUCP)</div>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Especialización en Estadística Aplicada</span>
+              <span class="date">08/2024 – 12/2024</span>
+            </div>
+            <div class="org">Instituto Nacional de Estadística e Informática (INEI)</div>
+          </div>
+
+          <div class="item">
+            <div class="item-head">
+              <span class="role">Bachiller en Sociología <span class="badge">Quinto superior</span></span>
+              <span class="date">03/2019 – 12/2024</span>
+            </div>
+            <div class="org">Universidad Nacional Mayor de San Marcos (UNMSM)</div>
+          </div>
+        </section>
+        </div>
+
+        <div class="col-side">
+        <section id="proyectos">
+          <h2>Proyectos</h2>
+          <div class="project">
+            <div class="project-title"><a href="https://github.com/ulisesrodas/conflictos_sociales">Dashboard de conflictos sociales en el Perú</a></div>
+            <p>Conflictos sociales registrados por la Defensoría del Pueblo (2019–2026): evolución mensual, mapa por departamento y ficha de cada caso.</p>
+            <div class="meta"><span class="tags"><span>Python</span><span>Streamlit</span><span>Dashboard web</span></span><a href="https://github.com/ulisesrodas/conflictos_sociales">Código</a></div>
+          </div>
+          <div class="project">
+            <div class="project-title"><a href="https://github.com/ulisesrodas/XPC-2020-2024">Ingresos y gastos per cápita en el Perú (2020–2024)</a></div>
+            <p>Recuperación pospandemia por departamento con la ENAHO: la sierra y la selva (Puno, Loreto, Huancavelica) se recuperan más lento que la costa.</p>
+            <div class="meta"><span class="tags"><span>R</span><span>Quarto</span><span>Shiny</span><span>ENAHO</span></span><a href="https://ulisesrodas.shinyapps.io/XPC-2020-2024/">Ver dashboard</a> · <a href="https://github.com/ulisesrodas/XPC-2020-2024">Código</a></div>
+          </div>
+          <div class="project">
+            <div class="project-title"><a href="https://github.com/ulisesrodas/CANCER-MAMA-CLUSTERING">Cáncer de mama con clustering</a></div>
+            <p>Clustering jerárquico sobre 569 biopsias: con solo 5 variables, separa grupos que coinciden en gran medida con el diagnóstico real.</p>
+            <div class="meta"><span class="tags"><span>R</span><span>Shiny</span><span>Machine learning</span></span><a href="https://ulisesrodas.shinyapps.io/cancer_dashboard/">Ver dashboard</a> · <a href="https://github.com/ulisesrodas/CANCER-MAMA-CLUSTERING">Código</a></div>
+          </div>
+          <div class="project">
+            <div class="project-title"><a href="https://github.com/ulisesrodas/INVIERTE.PE-Analisis-exploratorio">Auditoría de la inversión pública en el Perú (2020–2024)</a></div>
+            <p>ETL de ~381 mil proyectos de Invierte.pe: el sector Educación tiene un sobrecosto promedio de 462.6 %.</p>
+            <div class="meta"><span class="tags"><span>SQL</span><span>PostgreSQL</span><span>Python</span></span><a href="https://github.com/ulisesrodas/INVIERTE.PE-Analisis-exploratorio">Código</a></div>
+          </div>
+          <div class="project">
+            <div class="project-title"><a href="https://github.com/ulisesrodas/Latinobarometro2023_Analisis-exploratorio">La crisis de la democracia en América Latina</a></div>
+            <p>Latinobarómetro 2023 en El Salvador, Perú y Venezuela: “mano dura” tolerada, apatía estructural y brecha generacional.</p>
+            <div class="meta"><span class="tags"><span>Python</span><span>Pandas</span><span>Seaborn</span></span><a href="https://github.com/ulisesrodas/Latinobarometro2023_Analisis-exploratorio">Código</a></div>
+          </div>
+        </section>
+
+        <section id="publicaciones">
+          <h2>Artículos y ponencias</h2>
+          <div class="item">
+            <div class="item-head">
+              <span class="role"><a href="https://revistas.pucp.edu.pe/index.php/lacolmena/article/view/27726">“Democracia participativa y derechos humanos”</a></span>
+              <span class="date">2023</span>
+            </div>
+            <div class="org">Entrevista a Rael Mora, director y fundador del medio digital Wayka · Revista La Colmena</div>
+          </div>
+        </section>
+
+        <section id="herramientas">
+          <h2>Herramientas</h2>
+          <ul class="tools">
+            <li>R</li><li>Python</li><li>Positron</li><li>SPSS</li><li>Power BI</li><li>Excel</li><li>Claude Code</li><li>Prosecnur</li>
           </ul>
+        </section>
         </div>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Practicante de Market Research</span>
-            <span class="date">08/2025 – 02/2026</span>
-          </div>
-          <div class="org"><a href="https://www.rextie.com/">Rextie</a></div>
-          <ul>
-            <li>Planificación y desarrollo de entrevistas a clientes empresa, en coordinación con la gerencia de marketing (CMO).</li>
-            <li>Análisis de datos estructurados y no estructurados con Excel y Python para obtener insights y elaborar informes.</li>
-            <li>Estudios de benchmarking, posicionamiento de marca y diagnóstico de la competencia.</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Asistente de Investigación</span>
-            <span class="date">01/2024 – 08/2024</span>
-          </div>
-          <div class="org"><a href="https://www.pucp.edu.pe/">Pontificia Universidad Católica del Perú</a></div>
-          <ul>
-            <li>Limpieza y análisis de bases de datos públicas (ENAHO, Latinobarómetro) con R y SPSS para investigaciones sobre democracia y educación en América Latina.</li>
-            <li>Creación y despliegue de dashboards en Power BI para visualizar indicadores críticos.</li>
-          </ul>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Coordinador Editorial</span>
-            <span class="date">02/2023 – 01/2024</span>
-          </div>
-          <div class="org"><a href="https://revistas.pucp.edu.pe/index.php/lacolmena">Revista La Colmena PUCP</a> · Voluntariado</div>
-          <ul>
-            <li>Gestión de la comisión y de la estrategia editorial, ampliando la diversidad de autores y el posicionamiento de la revista.</li>
-            <li>Corrección de artículos y ensayos académicos según criterios metodológicos y normas APA 7.ª edición, con retroalimentación a los autores.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="educacion">
-        <h2>Educación</h2>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Diplomado en Ciencia de Datos para Ciencias Sociales y Gestión Pública</span>
-            <span class="date">06/2025 – 03/2026</span>
-          </div>
-          <div class="org">Pontificia Universidad Católica del Perú (PUCP)</div>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Especialización en Estadística Aplicada</span>
-            <span class="date">08/2024 – 12/2024</span>
-          </div>
-          <div class="org">Instituto Nacional de Estadística e Informática (INEI)</div>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <span class="role">Bachiller en Sociología <span class="badge">Quinto superior</span></span>
-            <span class="date">03/2019 – 12/2024</span>
-          </div>
-          <div class="org">Universidad Nacional Mayor de San Marcos (UNMSM)</div>
-        </div>
-      </section>
-
-      <section id="publicaciones">
-        <h2>Artículos y ponencias</h2>
-        <div class="item">
-          <div class="item-head">
-            <span class="role"><a href="https://revistas.pucp.edu.pe/index.php/lacolmena/article/view/27726">“Democracia participativa y derechos humanos”</a></span>
-            <span class="date">2023</span>
-          </div>
-          <div class="org">Entrevista a Rael Mora, director y fundador del medio digital Wayka · Revista La Colmena</div>
-        </div>
-      </section>
-
-      <section id="herramientas">
-        <h2>Herramientas</h2>
-        <ul class="tools">
-          <li>R</li><li>Python</li><li>Positron</li><li>SPSS</li><li>Power BI</li><li>Excel</li><li>Claude Code</li><li>Prosecnur</li>
-        </ul>
-      </section>
+      </div>
     </main>
 
     <footer>© 2026 Ulises Rodas Cienfuegos · Lima, Perú</footer>
